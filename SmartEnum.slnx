@@ -32,6 +32,7 @@
     <Project Path="test/SmartEnum.GuardClauses.UnitTests/SmartEnum.GuardClauses.UnitTests.csproj" />
     <Project Path="test/SmartEnum.JsonNet.UnitTests/SmartEnum.JsonNet.UnitTests.csproj" />
     <Project Path="test/SmartEnum.MessagePack.UnitTests/SmartEnum.MessagePack.UnitTests.csproj" />
+    <Project Path="test/SmartEnum.ModelBinding.UnitTests/SmartEnum.ModelBinding.UnitTests.csproj" />
     <Project Path="test/SmartEnum.ProtoBufNet.UnitTests/SmartEnum.ProtoBufNet.UnitTests.csproj" />
     <Project Path="test/SmartEnum.SystemTextJson.UnitTests/SmartEnum.SystemTextJson.UnitTests.csproj" />
     <Project Path="test/SmartEnum.UnitTests/SmartEnum.UnitTests.csproj" />
