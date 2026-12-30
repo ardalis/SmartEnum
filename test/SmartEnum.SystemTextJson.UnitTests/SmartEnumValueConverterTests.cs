@@ -62,6 +62,21 @@ namespace Ardalis.SmartEnum.SystemTextJson.UnitTests
         }
 
         [Fact]
+        public void RoundTripsDecimalValueWithoutLosingPrecision()
+        {
+            var options = new JsonSerializerOptions
+            {
+                Converters = { new SmartEnumValueConverter<TestEnumDecimal, decimal>() }
+            };
+
+            var json = JsonSerializer.Serialize(TestEnumDecimal.Instance, options);
+            var result = JsonSerializer.Deserialize<TestEnumDecimal>(json, options);
+
+            json.Should().Be("1.234567890123456789");
+            result.Should().BeSameAs(TestEnumDecimal.Instance);
+        }
+
+        [Fact]
         public void DeserializesValue()
         {
             var obj = JsonSerializer.Deserialize<TestClass>(JsonString, TestJsonConverters.ValueConverterOptions);
