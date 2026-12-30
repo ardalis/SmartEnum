@@ -96,6 +96,8 @@ namespace Ardalis.SmartEnum.SystemTextJson
                 return (TValue)(object)reader.GetSingle();
             if (typeof(TValue) == typeof(double))
                 return (TValue)(object)reader.GetDouble();
+            if (typeof(TValue) == typeof(decimal))
+                return (TValue)(object)reader.GetDecimal();
             if (typeof(TValue) == typeof(string))
                 return (TValue)(object)reader.GetString();
 

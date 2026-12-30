@@ -32,6 +32,13 @@ namespace Ardalis.SmartEnum.SystemTextJson.UnitTests
         TestEnumDouble(string name, double value) : base(name, value) { }
     }
 
+    public sealed class TestEnumDecimal : SmartEnum<TestEnumDecimal, decimal>
+    {
+        public static readonly TestEnumDecimal Instance = new TestEnumDecimal(nameof(Instance), 1.234567890123456789m);
+
+        TestEnumDecimal(string name, decimal value) : base(name, value) { }
+    }
+
     public sealed class TestEnumString : SmartEnum<TestEnumString, string>
     {
         public static readonly TestEnumString Instance = new TestEnumString(nameof(Instance), "1.5");
